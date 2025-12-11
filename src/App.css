@@ -1,0 +1,87 @@
+/* Base */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* Avoid unintended constraints */
+#root, .app-root {
+  width: 100%;
+}
+
+/* Optional: fine-tune headings */
+h1, h2 {
+  text-align: center;
+}
+
+/* 🔴 NEW LINES: Navbar ke liye custom color */
+.custom-navbar {
+  background-color: #0D1B2A; /* Dark Blue */
+}
+
+/* Alternative options (use one at a time) */
+/* .custom-navbar { background-color: #2C2C2C; } */ /* Charcoal Gray */
+/* .custom-navbar { background-color: #000000; } */ /* Black */
+/* .custom-navbar { background-color: #1B4332; } */ /* Dark Green */
+
+/* 🔴 NEW LINES: Header ke liye custom color */
+.custom-header {
+  background-color: #F8F9FA; /* Light Gray */
+  color: #0D1B2A; /* Dark Blue text */
+}
+
+/* -------------------- CARD STYLING -------------------- */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ✅ NEW LINES: Interactive states */
+
+/* Completed card */
+.card-done {
+  border: 1px solid #28a745; /* Green border */
+  background-color: #f6fff9;  /* Light green background */
+}
+
+/* Liked card */
+.card-liked {
+  border: 1px solid #dc3545; /* Red border */
+  box-shadow: 0 0 10px rgba(220, 53, 69, 0.3);
+}
+
+/* -------------------- THEME TOGGLE -------------------- */
+.theme-light {
+  background-color: #96b8db;
+  color: #94cb26;
+}
+
+.theme-dark {
+  background-color: #78d0db;
+  color: #eaeaea;
+}
+
+.theme-dark .card {
+  background-color: #00e4c2;
+  color: #ddd;
+  border-color: #2a2a2a;
+}
+
+.theme-dark .btn-light {
+  background-color: #534e4e;
+  color: #ddd;
+}
